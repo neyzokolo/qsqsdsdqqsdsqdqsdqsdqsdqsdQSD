@@ -1,0 +1,1485 @@
+[
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-0F17-7Y7Q-GVXA",
+      "botId": "1492280244558631075",
+      "targetUserId": "1493687984862789642",
+      "durationDays": 30
+    },
+    "createdAt": 1775857772595
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-0F17-7Y7Q-GVXA",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1775858150015
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-WJTV-58EW-UOTI",
+      "botId": "1492280244558631075",
+      "targetUserId": "1493687984862789642",
+      "durationDays": 30
+    },
+    "createdAt": 1775859532510
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-WJTV-58EW-UOTI",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1775859935458
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-GR2Q-ZUZQ-L2LI",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775860225814
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-GR2Q-ZUZQ-L2LI",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1775860285018
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-GR2Q-ZUZQ-L2LI",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1775860790373
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-GR2Q-ZUZQ-L2LI",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1775861016676
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-Q9KV-E9NT-V90U",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775862092445
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-3G1J-3UTW-5UNP",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775862160773
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-77GI-V31N-CY7Y",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775862404073
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-UAJM-OAE2-SOJF",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775862508383
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-GKBZ-NN3Z-ZRMX",
+      "botId": "1492280244558631075",
+      "targetUserId": "1332072417878737062",
+      "durationDays": 30
+    },
+    "createdAt": 1775862646829
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-OTBJ-4RYM-G79H",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776019874911
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-1P8X-4J5A-9BAE",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776020341494
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-9MZP-MQ6Q-I7ZY",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776020341496
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-9MZP-MQ6Q-I7ZY",
+      "botId": "1262992658935320702"
+    },
+    "createdAt": 1776020493124
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-FG6B-B6W8-HW6V",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776020578124
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-RV1J-KD3M-37SX",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776020578126
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-51VL-OKS4-PLA5",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776020578128
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-H0KO-M1MG-66NJ",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776099844739
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "key": "GS-QRKN-RHSY-TCPS",
+      "userId": "1332072417878737062",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776100369903
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-QRKN-RHSY-TCPS",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1776100456839
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-4ZML-LU9Z-5ZPF",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776100533753
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-4ZML-LU9Z-5ZPF",
+      "botId": "1400216900901802065"
+    },
+    "createdAt": 1776100584224
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-K73D-9ZD5-239R",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776114374412
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-V848-7PE1-DKML",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776114374413
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-ZHCV-GVSZ-S2ZP",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776114374415
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-E2RZ-6SN1-5JRU",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776212963883
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-E2RZ-6SN1-5JRU",
+      "botId": "1493762977701302384"
+    },
+    "createdAt": 1776213038033
+  },
+  {
+    "type": "PURGE_ALL_LICENSES",
+    "authorId": "1493687984862789642",
+    "data": {
+      "totalLicenses": 16,
+      "deployedBots": 4,
+      "totalBuyers": 0
+    },
+    "createdAt": 1776278130544
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-7N4J-UIKQ-SUP9",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776278272357
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-7N4J-UIKQ-SUP9",
+      "botId": "1493762977701302384"
+    },
+    "createdAt": 1776278456277
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-77IH-GEOR-L0L1",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776356802328
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1466321576483098829",
+    "data": {
+      "licenseKey": "GS-77IH-GEOR-L0L1",
+      "botId": "1491828673219793076"
+    },
+    "createdAt": 1776357734128
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-PNC5-6V4V-YN8O",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776358227998
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-BJCP-7XQ1-DLIZ",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776358227999
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-YI85-Z2WN-UI5X",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776368848436
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-E8A9-OS09-Y8TO",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776368848437
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-LKVH-PRVB-LM5E",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776368848438
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-YI85-Z2WN-UI5X",
+      "botId": "1491828673219793076"
+    },
+    "createdAt": 1776368978082
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-YI85-Z2WN-UI5X",
+      "botId": "1491828673219793076"
+    },
+    "createdAt": 1776369117530
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-YI85-Z2WN-UI5X",
+      "botId": "1491828673219793076"
+    },
+    "createdAt": 1776369347332
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-YI85-Z2WN-UI5X",
+      "botId": "1491828673219793076"
+    },
+    "createdAt": 1776369769758
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-4GX6-HW4S-ZE3M",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776447395361
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1126304049868853298",
+    "data": {
+      "licenseKey": "GS-4GX6-HW4S-ZE3M",
+      "botId": "1494753552323842330"
+    },
+    "createdAt": 1776448119964
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-F0FI-VNQ7-676I",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776453769819
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1126304049868853298",
+    "data": {
+      "licenseKey": "GS-F0FI-VNQ7-676I",
+      "botId": "1494753552323842330"
+    },
+    "createdAt": 1776453814237
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-1CT4-8F7X-JHCI",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776458025996
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1126304049868853298",
+    "data": {
+      "licenseKey": "GS-1CT4-8F7X-JHCI",
+      "botId": "1494798214031741099"
+    },
+    "createdAt": 1776458173258
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-WEB2-YFKH-HPZN",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776467164131
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-WEB2-YFKH-HPZN",
+      "botId": "1494798214031741099"
+    },
+    "createdAt": 1776467263714
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-C04R-3FX5-ILS7",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1776537513298
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1126304049868853298",
+    "data": {
+      "licenseKey": "GS-C04R-3FX5-ILS7",
+      "botId": "1492280244558631075"
+    },
+    "createdAt": 1776537705541
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-28GH-22HI-H9MJ",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776545193817
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-R384-1O0E-QWNQ",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776545193819
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-R384-1O0E-QWNQ",
+      "botId": "1495164532916621352"
+    },
+    "createdAt": 1776545884970
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1466801632510607383",
+    "data": {
+      "licenseKey": "GS-28GH-22HI-H9MJ",
+      "botId": "1495166286714638507"
+    },
+    "createdAt": 1776546035367
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-P1C7-OTYU-4VDL",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776550011189
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-W7QZ-KA22-9IN7",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776550011192
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-JNX9-TGUS-XRE2",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776550011194
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "801379572854816829",
+    "data": {
+      "licenseKey": "GS-P1C7-OTYU-4VDL",
+      "botId": "1487898125925482587"
+    },
+    "createdAt": 1776550322863
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1116414102638710934",
+    "data": {
+      "licenseKey": "GS-P1C7-OTYU-4VDL",
+      "botId": "1324787380376309823"
+    },
+    "createdAt": 1776550384280
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1093649857924833431",
+    "data": {
+      "licenseKey": "GS-W7QZ-KA22-9IN7",
+      "botId": "1495179186787061760"
+    },
+    "createdAt": 1776550543607
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1367592540357918927",
+    "data": {
+      "licenseKey": "GS-JNX9-TGUS-XRE2",
+      "botId": "1"
+    },
+    "createdAt": 1776550913047
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1218811755799642112",
+    "data": {
+      "licenseKey": "GS-JNX9-TGUS-XRE2",
+      "botId": "1486486290538037318"
+    },
+    "createdAt": 1776551005155
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1287466410532012044",
+    "data": {
+      "licenseKey": "GS-JNX9-TGUS-XRE2",
+      "botId": "1478171724234100867"
+    },
+    "createdAt": 1776551106016
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "801379572854816829",
+    "data": {
+      "licenseKey": "GS-W7QZ-KA22-9IN7",
+      "botId": "1487898125925482587"
+    },
+    "createdAt": 1776551256727
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-1NBH-B6X6-PX1K",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776551669449
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-31MM-4T6G-JRIP",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776551669451
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-8TNI-QFI4-KQSE",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776552422339
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1093649857924833431",
+    "data": {
+      "licenseKey": "GS-1NBH-B6X6-PX1K",
+      "botId": "1495179186787061760"
+    },
+    "createdAt": 1776552942862
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-2O2J-AKYK-B4HT",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "2m"
+    },
+    "createdAt": 1776552960526
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1218811755799642112",
+    "data": {
+      "licenseKey": "GS-2O2J-AKYK-B4HT",
+      "botId": "1494670000668147753"
+    },
+    "createdAt": 1776553052542
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "801379572854816829",
+    "data": {
+      "licenseKey": "GS-W7QZ-KA22-9IN7",
+      "botId": "1487898125925482587"
+    },
+    "createdAt": 1776555258979
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-V2UW-ZD11-IYYW",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776651777412
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1125107774762786946",
+    "data": {
+      "licenseKey": "GS-V2UW-ZD11-IYYW",
+      "botId": "1495608682157838497"
+    },
+    "createdAt": 1776651882731
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-SOSD-50J0-EQXO",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776809091788
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1495427239200821279",
+    "data": {
+      "licenseKey": "GS-SOSD-50J0-EQXO",
+      "botId": "4tRO8sYabnFRB65YZBhbyeebA8vwY73j"
+    },
+    "createdAt": 1776809242174
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-SVIF-X0XD-AIBH",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1776810537053
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1449134106402230385",
+    "data": {
+      "licenseKey": "GS-SVIF-X0XD-AIBH",
+      "botId": "1496218203129380914"
+    },
+    "createdAt": 1776811135432
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1484589101125472357",
+    "data": {
+      "licenseKey": "GS-YI85-Z2WN-UI5X",
+      "botId": "1498316084409929902"
+    },
+    "createdAt": 1777303796794
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "key": "GS-J38B-F7S9-CSWF",
+      "userId": "1332072417878737062",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1777307581070
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1484589101125472357",
+    "data": {
+      "licenseKey": "GS-J38B-F7S9-CSWF",
+      "botId": "1498316084409929902"
+    },
+    "createdAt": 1777307687702
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-MFY4-OLBK-9QEG",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777321485294
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "888689094950014986",
+    "data": {
+      "licenseKey": "GS-MFY4-OLBK-9QEG",
+      "botId": "1498016177539252334"
+    },
+    "createdAt": 1777322048691
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-69J2-GWEA-131T",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777326171514
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "372181096949088257",
+    "data": {
+      "licenseKey": "GS-69J2-GWEA-131T",
+      "botId": "1492215834695827678"
+    },
+    "createdAt": 1777326259985
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1449134106402230385",
+    "data": {
+      "licenseKey": "GS-SVIF-X0XD-AIBH",
+      "botId": "1499476168271990864"
+    },
+    "createdAt": 1777573507799
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-E9K2-W1MO-628U",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777574815200
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-E9K2-W1MO-628U",
+      "botId": "1499481636948148444"
+    },
+    "createdAt": 1777574882468
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-MPL4-OHL9-SUAY",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1777581062532
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1495427239200821279",
+    "data": {
+      "licenseKey": "GS-MPL4-OHL9-SUAY",
+      "botId": "1499508680012337182"
+    },
+    "createdAt": 1777581181149
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-YERY-KSWQ-7HU7",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777759137554
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-3I8Y-H9RH-EPNJ",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777759517613
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "993102291215319070",
+    "data": {
+      "licenseKey": "GS-YERY-KSWQ-7HU7",
+      "botId": "1500252762729087046"
+    },
+    "createdAt": 1777759662205
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1466801632510607383",
+    "data": {
+      "licenseKey": "GS-3I8Y-H9RH-EPNJ",
+      "botId": "1500257214420619344"
+    },
+    "createdAt": 1777759801007
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-7SI1-RRUS-0NPO",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777848451070
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1165657312220950648",
+    "data": {
+      "licenseKey": "GS-7SI1-RRUS-0NPO",
+      "botId": "1469298451882704896"
+    },
+    "createdAt": 1777849189184
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1165657312220950648",
+    "data": {
+      "licenseKey": "GS-7SI1-RRUS-0NPO",
+      "botId": "1469298451882704896"
+    },
+    "createdAt": 1777852731111
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-FCT1-K8KM-S04J",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1777924744690
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1248927128129503266",
+    "data": {
+      "licenseKey": "GS-FCT1-K8KM-S04J",
+      "botId": "1500950271684120627"
+    },
+    "createdAt": 1777925034254
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "key": "GS-ORHS-2AZK-2XPV",
+      "userId": "1332072417878737062",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778247902580
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1332072417878737062",
+    "data": {
+      "key": "GS-H2EH-UFL5-YIT8",
+      "userId": "1332072417878737062",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778250111556
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1332072417878737062",
+    "data": {
+      "licenseKey": "GS-H2EH-UFL5-YIT8",
+      "botId": "1502306392277647400"
+    },
+    "createdAt": 1778250160193
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-66T0-YVP6-7WZB",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778532711975
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-GLOD-QRN0-K63J",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778532727533
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1178799189040316577"
+    },
+    "createdAt": 1778533341712
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1360674142189523257",
+    "data": {
+      "licenseKey": "GS-66T0-YVP6-7WZB",
+      "botId": "1503503360857341962"
+    },
+    "createdAt": 1778533829511
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-E2T6-YT11-24GW",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778580437105
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-E2T6-YT11-24GW",
+      "botId": "1503700506185568327"
+    },
+    "createdAt": 1778580780554
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1178799189040316577"
+    },
+    "createdAt": 1778658536657
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-DQ6Q-U36P-1OQU",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778683070796
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1178799189040316577"
+    },
+    "createdAt": 1778773830421
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-7DE8-AA5E-GZIB",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778909943678
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1493687984862789642",
+    "data": {
+      "licenseKey": "GS-7DE8-AA5E-GZIB",
+      "botId": "1505074968512299192"
+    },
+    "createdAt": 1778910109879
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-V18Y-RVR5-1SQS",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480679
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-1BPK-7IQQ-SJTF",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480689
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-BR6J-Z1PA-V6TD",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480696
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-EK6X-ZPNR-OYCH",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480703
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-B3U3-IVYK-DZ1O",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480708
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-MOV3-VCRG-5YNH",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480714
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-O0C5-KRES-DIEL",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480720
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-Q6UE-LVCS-ZPPI",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480725
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-PGIC-QORC-IZ28",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480731
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-OZKL-WWZ1-UJTW",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480737
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-BVT2-3PUI-GLQD",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480744
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-3DYU-9LEB-E2TU",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480750
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-D3P4-POI9-R71L",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480757
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-O34P-6WO4-IRGT",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480764
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-NEWV-OQ6C-S3UI",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480769
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-5NBV-PX28-Z0BM",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480774
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-BDWN-ZWN9-I608",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480779
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-SXPT-X6KU-YXKV",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480787
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-NCLE-HPPW-K821",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480792
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-W86C-JI4Q-82Z4",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "6m"
+    },
+    "createdAt": 1778920480799
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-BJ3K-WBNT-Q72C",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1778965383818
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1447694730820456609",
+    "data": {
+      "licenseKey": "GS-BJ3K-WBNT-Q72C",
+      "botId": "1505315187098517586"
+    },
+    "createdAt": 1778965714689
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1447694730820456609",
+    "data": {
+      "licenseKey": "GS-BJ3K-WBNT-Q72C",
+      "botId": "1505315187098517586"
+    },
+    "createdAt": 1778966001245
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1505586697994506503"
+    },
+    "createdAt": 1779030516125
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1505586697994506503"
+    },
+    "createdAt": 1779117158279
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "899230597262749736",
+    "data": {
+      "licenseKey": "GS-GLOD-QRN0-K63J",
+      "botId": "1505586697994506503"
+    },
+    "createdAt": 1779117385396
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-QME5-AQ30-4D1M",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "lifetime"
+    },
+    "createdAt": 1779701543636
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1178689107254317086",
+    "data": {
+      "licenseKey": "GS-QME5-AQ30-4D1M",
+      "botId": "1178689107254317086"
+    },
+    "createdAt": 1779701755828
+  },
+  {
+    "type": "LICENSE_CREATE",
+    "authorId": "1493687984862789642",
+    "data": {
+      "key": "GS-55P2-ZTDY-FF0Z",
+      "userId": "1493687984862789642",
+      "botId": "N/A",
+      "duration": "1m"
+    },
+    "createdAt": 1779995217546
+  },
+  {
+    "type": "BOT_DEPLOY",
+    "authorId": "1495023747546222612",
+    "data": {
+      "licenseKey": "GS-55P2-ZTDY-FF0Z",
+      "botId": "1509634511921741884"
+    },
+    "createdAt": 1779995710393
+  }
+]

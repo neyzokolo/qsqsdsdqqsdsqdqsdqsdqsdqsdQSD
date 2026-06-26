@@ -1,0 +1,5174 @@
+[
+  {
+    "id": "M36UZ244",
+    "name": "dmall BlueLite",
+    "types": [
+      "role",
+      "emoji",
+      "salon",
+      "ban"
+    ],
+    "createdAt": 1776107014436,
+    "createdBy": "1493687984862789642",
+    "data": {
+      "roles": [
+        {
+          "name": "nouveau rôle",
+          "color": "#000000",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "1152848410707128",
+          "position": 6
+        },
+        {
+          "name": "Membre",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 4
+        }
+      ],
+      "emojis": [],
+      "channels": [
+        {
+          "name": "testeeee",
+          "type": 0,
+          "parentId": null,
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 30
+        },
+        {
+          "name": "Salons textuels",
+          "type": 4,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Salons vocaux",
+          "type": 4,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "dmall",
+          "type": 0,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "1",
+          "type": 0,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "👤 Humains: 6",
+          "type": 2,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "2",
+          "type": 0,
+          "parentId": "1493059522028241067",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🤖 Bots: 4",
+          "type": 2,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "closed-3",
+          "type": 0,
+          "parentId": "1493059522028241067",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "testeeee",
+          "type": 0,
+          "parentId": "1493059522028241067",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 30
+        },
+        {
+          "name": "dev-supreme-bot",
+          "type": 0,
+          "parentId": "1493059522028241067",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "verification",
+          "type": 0,
+          "parentId": "1493059522028241067",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        }
+      ],
+      "bans": [
+        {
+          "userId": "1163554013376168086",
+          "reason": null
+        }
+      ]
+    },
+    "global": true
+  },
+  {
+    "id": "ARKM4OOX",
+    "name": "FlashLow - FiveM",
+    "types": [
+      "role",
+      "emoji",
+      "salon",
+      "ban"
+    ],
+    "createdAt": 1776644243955,
+    "createdBy": "1125107774762786946",
+    "data": {
+      "roles": [
+        {
+          "name": "Candidature Accepté",
+          "color": "#0eec1e",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 77
+        },
+        {
+          "name": "Candidature Refusé",
+          "color": "#f50404",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 76
+        },
+        {
+          "name": "Int",
+          "color": "#000000",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 75
+        },
+        {
+          "name": "S",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 74
+        },
+        {
+          "name": "Avertissement - 1",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6442450944",
+          "position": 73
+        },
+        {
+          "name": "Avertissement - 2",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 72
+        },
+        {
+          "name": "Avertissement - 3",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 71
+        },
+        {
+          "name": "Avertissement - 4 (Only MT)",
+          "color": "#b12121",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 70
+        },
+        {
+          "name": "Avertissement - 5 (Only MT)",
+          "color": "#b41f1f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 69
+        },
+        {
+          "name": "Notification Evénement",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 68
+        },
+        {
+          "name": "Notification Giveways",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 67
+        },
+        {
+          "name": "Notification Légal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 66
+        },
+        {
+          "name": "Notification Illégal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 65
+        },
+        {
+          "name": "Citoyen/ne",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 64
+        },
+        {
+          "name": "Contributeurs",
+          "color": "#ffbb00",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 63
+        },
+        {
+          "name": "VIP",
+          "color": "#6f7ae6",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 62
+        },
+        {
+          "name": "Soutiens Discord",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 61
+        },
+        {
+          "name": "Attente d’entretien",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 60
+        },
+        {
+          "name": "Permission Bleu - IG",
+          "color": "#338bff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 59
+        },
+        {
+          "name": "Permission Jaune - IG",
+          "color": "#feff64",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 58
+        },
+        {
+          "name": "Permission Orange - IG",
+          "color": "#ff8d41",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 57
+        },
+        {
+          "name": "Permission Rouge - IG",
+          "color": "#ff0000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 56
+        },
+        {
+          "name": "Permission Noir - IG",
+          "color": "#020202",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 55
+        },
+        {
+          "name": "Amis",
+          "color": "#81ffa4",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 54
+        },
+        {
+          "name": "Droit Jouer Perm",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 53
+        },
+        {
+          "name": "💳・Pass Trillion6ire",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 52
+        },
+        {
+          "name": "💸・Pass Júan",
+          "color": "#2ecc71",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 51
+        },
+        {
+          "name": "🫀・Celsius PASS",
+          "color": "#070505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 50
+        },
+        {
+          "name": "Lix Pass",
+          "color": "#ff00c3",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 49
+        },
+        {
+          "name": "⭐・Pass zabox",
+          "color": "#fff300",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 48
+        },
+        {
+          "name": "Pass Supreme ( interdiction de se mettre )",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 47
+        },
+        {
+          "name": "Pôle Illégal",
+          "color": "#e00707",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 46
+        },
+        {
+          "name": "Pôle Légal",
+          "color": "#1f8b4c",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 45
+        },
+        {
+          "name": "Staff de la semaine",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 44
+        },
+        {
+          "name": "Staff GTANEW",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6542068737",
+          "position": 43
+        },
+        {
+          "name": "Main Team",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "29360128",
+          "position": 42
+        },
+        {
+          "name": "Responsable Team",
+          "color": "#ff6365",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "1026",
+          "position": 41
+        },
+        {
+          "name": "CM Test",
+          "color": "#6ea8ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 40
+        },
+        {
+          "name": "Support - Discord",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 39
+        },
+        {
+          "name": "Helper - IG",
+          "color": "#97ff90",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 38
+        },
+        {
+          "name": "Modérateur - IG",
+          "color": "#60ffdd",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 37
+        },
+        {
+          "name": "Administrateur - IG",
+          "color": "#c393ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 36
+        },
+        {
+          "name": "SuperAdmin - IG",
+          "color": "#ff4444",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 35
+        },
+        {
+          "name": "Pôle Evénementiel",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 34
+        },
+        {
+          "name": "Community Manager",
+          "color": "#a5a5a5",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 33
+        },
+        {
+          "name": "Gérants",
+          "color": "#77ff83",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 32
+        },
+        {
+          "name": "Business Team",
+          "color": "#7991ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 31
+        },
+        {
+          "name": "Gérant Unban",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 30
+        },
+        {
+          "name": "Gérants Global",
+          "color": "#ffee8d",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "128",
+          "position": 29
+        },
+        {
+          "name": "Responsable CM",
+          "color": "#d60e11",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469901312",
+          "position": 28
+        },
+        {
+          "name": "Responsable Staff",
+          "color": "#ff904b",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469904512",
+          "position": 27
+        },
+        {
+          "name": "Gérants Serveur",
+          "color": "#6dd3ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "4830932615",
+          "position": 26
+        },
+        {
+          "name": "Gérant Staff",
+          "color": "#b940ff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 25
+        },
+        {
+          "name": "Gérant GtaNew",
+          "color": "#2cff30",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 24
+        },
+        {
+          "name": "?",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2082080153796162",
+          "position": 23
+        },
+        {
+          "name": "Développeur",
+          "color": "#83b4ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 22
+        },
+        {
+          "name": "GameMaster",
+          "color": "#8f9aff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 21
+        },
+        {
+          "name": "AntiCheat",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 20
+        },
+        {
+          "name": "€",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "964805615550401",
+          "position": 19
+        },
+        {
+          "name": "Co Fondateurs",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 18
+        },
+        {
+          "name": "All",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107625516691393",
+          "position": 17
+        },
+        {
+          "name": "$",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2108862496636867",
+          "position": 16
+        },
+        {
+          "name": "&",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107762985009089",
+          "position": 15
+        },
+        {
+          "name": "Fondateurs",
+          "color": "#ff0000",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "8589934551",
+          "position": 14
+        },
+        {
+          "name": "Kings",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 13
+        },
+        {
+          "name": "Júan",
+          "color": "#00c0ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 12
+        },
+        {
+          "name": "Celsius",
+          "color": "#050505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 11
+        },
+        {
+          "name": "Zabox/Trillion6ire",
+          "color": "#9500ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2100065597915095",
+          "position": 10
+        },
+        {
+          "name": "perm admin",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 9
+        },
+        {
+          "name": "Pepistar/NMZ",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 8
+        },
+        {
+          "name": "R/P",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 7
+        },
+        {
+          "name": "𝐋𝐢𝐱/𝐋𝐨𝐯𝐞𝐌𝐚𝐜𝐡𝐢𝐧𝐞",
+          "color": "#a959ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 6
+        },
+        {
+          "name": "GtaNewRP",
+          "color": "#e8d746",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "262152",
+          "position": 5
+        },
+        {
+          "name": "406",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 4
+        },
+        {
+          "name": "407",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 3
+        }
+      ],
+      "emojis": [],
+      "channels": [
+        {
+          "name": "⚡・Support",
+          "type": 4,
+          "parentId": null,
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestion-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-ig",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・game-master",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📁・reglement-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🪪・uuid",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🌍・community-manager",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・leboncoin",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absence",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔴・catégorie-illégal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・recrutement-illégal",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 1800
+        },
+        {
+          "name": "⚡・Général",
+          "type": 4,
+          "parentId": null,
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・spoil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 1/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 2/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 19,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Global",
+          "type": 4,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎆・rank-up-demote-derank",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 3/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📩・tickets",
+          "type": 0,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・suspicion-cheat",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Community Manager",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 20,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Boutique",
+          "type": 4,
+          "parentId": null,
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal",
+          "type": 4,
+          "parentId": null,
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 4/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・new-boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Event",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🍂・soutien",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 7/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏤・gouvernement",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・suggestions-events",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Community Managers",
+          "type": 4,
+          "parentId": null,
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 5/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲sanction-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaways-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚀・statistiques-discord",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・vidéos",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲reglement-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・photos-vidéo",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Roleplay",
+          "type": 4,
+          "parentId": null,
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・perm-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Gerant",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 22,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 2/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absences-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼︲reglement-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 5/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente Support",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚅・arrivées",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✅・réponse-candidature",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・patch-notes",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal/Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Evenementielle",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 23,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "RC Staff / CM",
+          "type": 4,
+          "parentId": null,
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔨・se-connecter",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 1/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 2",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 6/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📌・sondages",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・bilan-video",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・profil",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・général",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・report-bug",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaway",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・business-team",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・métiers-orga",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・instagram",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎓・Staff",
+          "type": 4,
+          "parentId": null,
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Informations",
+          "type": 4,
+          "parentId": null,
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❌・sanction",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Attente Entretiens",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "idées",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・Entretien Staff",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 21,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 3/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎈・évenements",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 8/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 2/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-event",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏴・darkchat",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🤖・cmd",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・demande-role",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📋・explication",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・rb-arme-give",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💸・mainteam",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Unban",
+          "type": 4,
+          "parentId": null,
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛑・sanction-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎬・streaming",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 3600
+        },
+        {
+          "name": "📈・cota-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestions",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕘・demande-rp",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "👋・accueil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 10/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📜・rôles",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📰・recrutement-staff",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-haut-gradés",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-live",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・quota-report",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・discord",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 1",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💝・Nous soutenir",
+          "type": 4,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente remboursement",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Support",
+          "type": 4,
+          "parentId": null,
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "MAINTEAM",
+          "type": 4,
+          "parentId": null,
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 1/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢︲annonce-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🟢・catégorie-legal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 9/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💖・annonce",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🧩・wiki",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 4/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        }
+      ],
+      "bans": []
+    },
+    "global": true
+  },
+  {
+    "id": "BSUJBE2J",
+    "name": "FlashLow - FiveM",
+    "types": [
+      "role",
+      "emoji",
+      "salon",
+      "ban"
+    ],
+    "createdAt": 1776644966619,
+    "createdBy": "1125107774762786946",
+    "data": {
+      "roles": [
+        {
+          "name": "Candidature Accepté",
+          "color": "#0eec1e",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 77
+        },
+        {
+          "name": "Candidature Refusé",
+          "color": "#f50404",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 76
+        },
+        {
+          "name": "Int",
+          "color": "#000000",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 75
+        },
+        {
+          "name": "S",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 74
+        },
+        {
+          "name": "Avertissement - 1",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6442450944",
+          "position": 73
+        },
+        {
+          "name": "Avertissement - 2",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 72
+        },
+        {
+          "name": "Avertissement - 3",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 71
+        },
+        {
+          "name": "Avertissement - 4 (Only MT)",
+          "color": "#b12121",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 70
+        },
+        {
+          "name": "Avertissement - 5 (Only MT)",
+          "color": "#b41f1f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 69
+        },
+        {
+          "name": "Notification Evénement",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 68
+        },
+        {
+          "name": "Notification Giveways",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 67
+        },
+        {
+          "name": "Notification Légal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 66
+        },
+        {
+          "name": "Notification Illégal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 65
+        },
+        {
+          "name": "Citoyen/ne",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 64
+        },
+        {
+          "name": "Contributeurs",
+          "color": "#ffbb00",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 63
+        },
+        {
+          "name": "VIP",
+          "color": "#6f7ae6",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 62
+        },
+        {
+          "name": "Soutiens Discord",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 61
+        },
+        {
+          "name": "Attente d’entretien",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 60
+        },
+        {
+          "name": "Permission Bleu - IG",
+          "color": "#338bff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 59
+        },
+        {
+          "name": "Permission Jaune - IG",
+          "color": "#feff64",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 58
+        },
+        {
+          "name": "Permission Orange - IG",
+          "color": "#ff8d41",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 57
+        },
+        {
+          "name": "Permission Rouge - IG",
+          "color": "#ff0000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 56
+        },
+        {
+          "name": "Permission Noir - IG",
+          "color": "#020202",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 55
+        },
+        {
+          "name": "Amis",
+          "color": "#81ffa4",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 54
+        },
+        {
+          "name": "Droit Jouer Perm",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 53
+        },
+        {
+          "name": "💳・Pass Trillion6ire",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 52
+        },
+        {
+          "name": "💸・Pass Júan",
+          "color": "#2ecc71",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 51
+        },
+        {
+          "name": "🫀・Celsius PASS",
+          "color": "#070505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 50
+        },
+        {
+          "name": "Lix Pass",
+          "color": "#ff00c3",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 49
+        },
+        {
+          "name": "⭐・Pass zabox",
+          "color": "#fff300",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 48
+        },
+        {
+          "name": "Pass Supreme ( interdiction de se mettre )",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 47
+        },
+        {
+          "name": "Pôle Illégal",
+          "color": "#e00707",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 46
+        },
+        {
+          "name": "Pôle Légal",
+          "color": "#1f8b4c",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 45
+        },
+        {
+          "name": "Staff de la semaine",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 44
+        },
+        {
+          "name": "Staff GTANEW",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6542068737",
+          "position": 43
+        },
+        {
+          "name": "Main Team",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "29360128",
+          "position": 42
+        },
+        {
+          "name": "Responsable Team",
+          "color": "#ff6365",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "1026",
+          "position": 41
+        },
+        {
+          "name": "CM Test",
+          "color": "#6ea8ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 40
+        },
+        {
+          "name": "Support - Discord",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 39
+        },
+        {
+          "name": "Helper - IG",
+          "color": "#97ff90",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 38
+        },
+        {
+          "name": "Modérateur - IG",
+          "color": "#60ffdd",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 37
+        },
+        {
+          "name": "Administrateur - IG",
+          "color": "#c393ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 36
+        },
+        {
+          "name": "SuperAdmin - IG",
+          "color": "#ff4444",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 35
+        },
+        {
+          "name": "Pôle Evénementiel",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 34
+        },
+        {
+          "name": "Community Manager",
+          "color": "#a5a5a5",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 33
+        },
+        {
+          "name": "Gérants",
+          "color": "#77ff83",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 32
+        },
+        {
+          "name": "Business Team",
+          "color": "#7991ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 31
+        },
+        {
+          "name": "Gérant Unban",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 30
+        },
+        {
+          "name": "Gérants Global",
+          "color": "#ffee8d",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "128",
+          "position": 29
+        },
+        {
+          "name": "Responsable CM",
+          "color": "#d60e11",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469901312",
+          "position": 28
+        },
+        {
+          "name": "Responsable Staff",
+          "color": "#ff904b",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469904512",
+          "position": 27
+        },
+        {
+          "name": "Gérants Serveur",
+          "color": "#6dd3ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "4830932615",
+          "position": 26
+        },
+        {
+          "name": "Gérant Staff",
+          "color": "#b940ff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 25
+        },
+        {
+          "name": "Gérant GtaNew",
+          "color": "#2cff30",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 24
+        },
+        {
+          "name": "?",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2082080153796162",
+          "position": 23
+        },
+        {
+          "name": "Développeur",
+          "color": "#83b4ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 22
+        },
+        {
+          "name": "GameMaster",
+          "color": "#8f9aff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 21
+        },
+        {
+          "name": "AntiCheat",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 20
+        },
+        {
+          "name": "€",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "964805615550401",
+          "position": 19
+        },
+        {
+          "name": "Co Fondateurs",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 18
+        },
+        {
+          "name": "All",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107625516691393",
+          "position": 17
+        },
+        {
+          "name": "$",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2108862496636867",
+          "position": 16
+        },
+        {
+          "name": "&",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107762985009089",
+          "position": 15
+        },
+        {
+          "name": "Fondateurs",
+          "color": "#ff0000",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "8589934551",
+          "position": 14
+        },
+        {
+          "name": "Kings",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 13
+        },
+        {
+          "name": "Júan",
+          "color": "#00c0ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 12
+        },
+        {
+          "name": "Celsius",
+          "color": "#050505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 11
+        },
+        {
+          "name": "Zabox/Trillion6ire",
+          "color": "#9500ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2100065597915095",
+          "position": 10
+        },
+        {
+          "name": "perm admin",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 9
+        },
+        {
+          "name": "Pepistar/NMZ",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 8
+        },
+        {
+          "name": "R/P",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 7
+        },
+        {
+          "name": "𝐋𝐢𝐱/𝐋𝐨𝐯𝐞𝐌𝐚𝐜𝐡𝐢𝐧𝐞",
+          "color": "#a959ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 6
+        },
+        {
+          "name": "GtaNewRP",
+          "color": "#e8d746",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "262152",
+          "position": 5
+        },
+        {
+          "name": "406",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 4
+        },
+        {
+          "name": "407",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 3
+        }
+      ],
+      "emojis": [],
+      "channels": [
+        {
+          "name": "⚡・Support",
+          "type": 4,
+          "parentId": null,
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestion-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-ig",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・game-master",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📁・reglement-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🪪・uuid",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🌍・community-manager",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・leboncoin",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absence",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔴・catégorie-illégal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・recrutement-illégal",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 1800
+        },
+        {
+          "name": "⚡・Général",
+          "type": 4,
+          "parentId": null,
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・spoil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 1/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 2/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 19,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Global",
+          "type": 4,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎆・rank-up-demote-derank",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 3/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📩・tickets",
+          "type": 0,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・suspicion-cheat",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Community Manager",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 20,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Boutique",
+          "type": 4,
+          "parentId": null,
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal",
+          "type": 4,
+          "parentId": null,
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 4/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・new-boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Event",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🍂・soutien",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 7/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏤・gouvernement",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・suggestions-events",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Community Managers",
+          "type": 4,
+          "parentId": null,
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 5/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲sanction-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaways-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚀・statistiques-discord",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・vidéos",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲reglement-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・photos-vidéo",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Roleplay",
+          "type": 4,
+          "parentId": null,
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・perm-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Gerant",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 22,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 2/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absences-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼︲reglement-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 5/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente Support",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚅・arrivées",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✅・réponse-candidature",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・patch-notes",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal/Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Evenementielle",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 23,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "RC Staff / CM",
+          "type": 4,
+          "parentId": null,
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔨・se-connecter",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 1/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 2",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 6/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📌・sondages",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・bilan-video",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・profil",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・général",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・report-bug",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaway",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・business-team",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・métiers-orga",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・instagram",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎓・Staff",
+          "type": 4,
+          "parentId": null,
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Informations",
+          "type": 4,
+          "parentId": null,
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❌・sanction",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Attente Entretiens",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "idées",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・Entretien Staff",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 21,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 3/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎈・évenements",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 8/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 2/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-event",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏴・darkchat",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🤖・cmd",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・demande-role",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📋・explication",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・rb-arme-give",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💸・mainteam",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Unban",
+          "type": 4,
+          "parentId": null,
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛑・sanction-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎬・streaming",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 3600
+        },
+        {
+          "name": "📈・cota-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestions",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕘・demande-rp",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "👋・accueil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 10/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📜・rôles",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📰・recrutement-staff",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-haut-gradés",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-live",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・quota-report",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・discord",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 1",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💝・Nous soutenir",
+          "type": 4,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente remboursement",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Support",
+          "type": 4,
+          "parentId": null,
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "MAINTEAM",
+          "type": 4,
+          "parentId": null,
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 1/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢︲annonce-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🟢・catégorie-legal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 9/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💖・annonce",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🧩・wiki",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 4/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        }
+      ],
+      "bans": []
+    },
+    "global": true
+  },
+  {
+    "id": "OS26HH0A",
+    "name": "FlashLow - FiveM",
+    "types": [
+      "role",
+      "emoji",
+      "salon",
+      "ban"
+    ],
+    "createdAt": 1776645790235,
+    "createdBy": "1125107774762786946",
+    "data": {
+      "roles": [
+        {
+          "name": "Candidature Accepté",
+          "color": "#0eec1e",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 77
+        },
+        {
+          "name": "Candidature Refusé",
+          "color": "#f50404",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 76
+        },
+        {
+          "name": "Int",
+          "color": "#000000",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 75
+        },
+        {
+          "name": "S",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 74
+        },
+        {
+          "name": "Avertissement - 1",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6442450944",
+          "position": 73
+        },
+        {
+          "name": "Avertissement - 2",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 72
+        },
+        {
+          "name": "Avertissement - 3",
+          "color": "#b80a0a",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 71
+        },
+        {
+          "name": "Avertissement - 4 (Only MT)",
+          "color": "#b12121",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 70
+        },
+        {
+          "name": "Avertissement - 5 (Only MT)",
+          "color": "#b41f1f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 69
+        },
+        {
+          "name": "Notification Evénement",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 68
+        },
+        {
+          "name": "Notification Giveways",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 67
+        },
+        {
+          "name": "Notification Légal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 66
+        },
+        {
+          "name": "Notification Illégal",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 65
+        },
+        {
+          "name": "Citoyen/ne",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 64
+        },
+        {
+          "name": "Contributeurs",
+          "color": "#ffbb00",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 63
+        },
+        {
+          "name": "VIP",
+          "color": "#6f7ae6",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 62
+        },
+        {
+          "name": "Soutiens Discord",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 61
+        },
+        {
+          "name": "Attente d’entretien",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 60
+        },
+        {
+          "name": "Permission Bleu - IG",
+          "color": "#338bff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 59
+        },
+        {
+          "name": "Permission Jaune - IG",
+          "color": "#feff64",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 58
+        },
+        {
+          "name": "Permission Orange - IG",
+          "color": "#ff8d41",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 57
+        },
+        {
+          "name": "Permission Rouge - IG",
+          "color": "#ff0000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 56
+        },
+        {
+          "name": "Permission Noir - IG",
+          "color": "#020202",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 55
+        },
+        {
+          "name": "Amis",
+          "color": "#81ffa4",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 54
+        },
+        {
+          "name": "Droit Jouer Perm",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 53
+        },
+        {
+          "name": "💳・Pass Trillion6ire",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 52
+        },
+        {
+          "name": "💸・Pass Júan",
+          "color": "#2ecc71",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 51
+        },
+        {
+          "name": "🫀・Celsius PASS",
+          "color": "#070505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 50
+        },
+        {
+          "name": "Lix Pass",
+          "color": "#ff00c3",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 49
+        },
+        {
+          "name": "⭐・Pass zabox",
+          "color": "#fff300",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 48
+        },
+        {
+          "name": "Pass Supreme ( interdiction de se mettre )",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 47
+        },
+        {
+          "name": "Pôle Illégal",
+          "color": "#e00707",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 46
+        },
+        {
+          "name": "Pôle Légal",
+          "color": "#1f8b4c",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 45
+        },
+        {
+          "name": "Staff de la semaine",
+          "color": "#ffffff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 44
+        },
+        {
+          "name": "Staff GTANEW",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "6542068737",
+          "position": 43
+        },
+        {
+          "name": "Main Team",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "29360128",
+          "position": 42
+        },
+        {
+          "name": "Responsable Team",
+          "color": "#ff6365",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "1026",
+          "position": 41
+        },
+        {
+          "name": "CM Test",
+          "color": "#6ea8ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 40
+        },
+        {
+          "name": "Support - Discord",
+          "color": "#3498db",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 39
+        },
+        {
+          "name": "Helper - IG",
+          "color": "#97ff90",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 38
+        },
+        {
+          "name": "Modérateur - IG",
+          "color": "#60ffdd",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 37
+        },
+        {
+          "name": "Administrateur - IG",
+          "color": "#c393ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 36
+        },
+        {
+          "name": "SuperAdmin - IG",
+          "color": "#ff4444",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 35
+        },
+        {
+          "name": "Pôle Evénementiel",
+          "color": "#f1c40f",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 34
+        },
+        {
+          "name": "Community Manager",
+          "color": "#a5a5a5",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 33
+        },
+        {
+          "name": "Gérants",
+          "color": "#77ff83",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 32
+        },
+        {
+          "name": "Business Team",
+          "color": "#7991ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 31
+        },
+        {
+          "name": "Gérant Unban",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 30
+        },
+        {
+          "name": "Gérants Global",
+          "color": "#ffee8d",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "128",
+          "position": 29
+        },
+        {
+          "name": "Responsable CM",
+          "color": "#d60e11",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469901312",
+          "position": 28
+        },
+        {
+          "name": "Responsable Staff",
+          "color": "#ff904b",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "469904512",
+          "position": 27
+        },
+        {
+          "name": "Gérants Serveur",
+          "color": "#6dd3ff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "4830932615",
+          "position": 26
+        },
+        {
+          "name": "Gérant Staff",
+          "color": "#b940ff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 25
+        },
+        {
+          "name": "Gérant GtaNew",
+          "color": "#2cff30",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 24
+        },
+        {
+          "name": "?",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2082080153796162",
+          "position": 23
+        },
+        {
+          "name": "Développeur",
+          "color": "#83b4ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 22
+        },
+        {
+          "name": "GameMaster",
+          "color": "#8f9aff",
+          "hoist": true,
+          "mentionable": true,
+          "permissions": "268435456",
+          "position": 21
+        },
+        {
+          "name": "AntiCheat",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": true,
+          "permissions": "0",
+          "position": 20
+        },
+        {
+          "name": "€",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "964805615550401",
+          "position": 19
+        },
+        {
+          "name": "Co Fondateurs",
+          "color": "#ffffff",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 18
+        },
+        {
+          "name": "All",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107625516691393",
+          "position": 17
+        },
+        {
+          "name": "$",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2108862496636867",
+          "position": 16
+        },
+        {
+          "name": "&",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2107762985009089",
+          "position": 15
+        },
+        {
+          "name": "Fondateurs",
+          "color": "#ff0000",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "8589934551",
+          "position": 14
+        },
+        {
+          "name": "Kings",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 13
+        },
+        {
+          "name": "Júan",
+          "color": "#00c0ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 12
+        },
+        {
+          "name": "Celsius",
+          "color": "#050505",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 11
+        },
+        {
+          "name": "Zabox/Trillion6ire",
+          "color": "#9500ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "2100065597915095",
+          "position": 10
+        },
+        {
+          "name": "perm admin",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 9
+        },
+        {
+          "name": "Pepistar/NMZ",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 8
+        },
+        {
+          "name": "R/P",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "0",
+          "position": 7
+        },
+        {
+          "name": "𝐋𝐢𝐱/𝐋𝐨𝐯𝐞𝐌𝐚𝐜𝐡𝐢𝐧𝐞",
+          "color": "#a959ff",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 6
+        },
+        {
+          "name": "GtaNewRP",
+          "color": "#e8d746",
+          "hoist": true,
+          "mentionable": false,
+          "permissions": "262152",
+          "position": 5
+        },
+        {
+          "name": "406",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 4
+        },
+        {
+          "name": "407",
+          "color": "#000000",
+          "hoist": false,
+          "mentionable": false,
+          "permissions": "8",
+          "position": 3
+        }
+      ],
+      "emojis": [],
+      "channels": [
+        {
+          "name": "⚡・Support",
+          "type": 4,
+          "parentId": null,
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestion-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces-ig",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・game-master",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📁・reglement-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🪪・uuid",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🌍・community-manager",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・leboncoin",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absence",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔴・catégorie-illégal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・recrutement-illégal",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 1800
+        },
+        {
+          "name": "⚡・Général",
+          "type": 4,
+          "parentId": null,
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・spoil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 1/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・Verification 2/2",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 19,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Global",
+          "type": 4,
+          "parentId": null,
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎆・rank-up-demote-derank",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 3/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📩・tickets",
+          "type": 0,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・suspicion-cheat",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Community Manager",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 20,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Boutique",
+          "type": 4,
+          "parentId": null,
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal",
+          "type": 4,
+          "parentId": null,
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 4/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・new-boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Event",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🍂・soutien",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 7/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏤・gouvernement",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・suggestions-events",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Community Managers",
+          "type": 4,
+          "parentId": null,
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 5/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲sanction-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaways-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚀・statistiques-discord",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・vidéos",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚︲reglement-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・photos-vidéo",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Roleplay",
+          "type": 4,
+          "parentId": null,
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔫・perm-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Gerant",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 22,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 2/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚫・absences-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼︲reglement-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 5/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 17,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente Support",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🚅・arrivées",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✅・réponse-candidature",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💻・patch-notes",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Illégal/Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛒・boutique",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💎・Voc Evenementielle",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 23,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "RC Staff / CM",
+          "type": 4,
+          "parentId": null,
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🔨・se-connecter",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 1/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discussion-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 2",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 6/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📌・sondages",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・bilan-video",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎥・profil",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・général",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・report-bug",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢・annonces",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・giveaway",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎁・business-team",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・métiers-orga",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📷・instagram",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎓・Staff",
+          "type": 4,
+          "parentId": null,
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Informations",
+          "type": 4,
+          "parentId": null,
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❌・sanction",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 6,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Attente Entretiens",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "idées",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 18,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💼・Entretien Staff",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 21,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Légal",
+          "type": 4,
+          "parentId": null,
+          "position": 14,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 3/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎈・évenements",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 8/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 2/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-event",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🏴・darkchat",
+          "type": 0,
+          "parentId": "1395214652501131442",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🤖・cmd",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・demande-role",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📋・explication",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📚・rb-arme-give",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 10,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💸・mainteam",
+          "type": 0,
+          "parentId": "1395214651842625538",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Unban",
+          "type": 4,
+          "parentId": null,
+          "position": 15,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🛑・sanction-staff",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎬・streaming",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 3600
+        },
+        {
+          "name": "📈・cota-cm",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "❓・suggestions",
+          "type": 0,
+          "parentId": "1395214652325101662",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕘・demande-rp",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "👋・accueil",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 3,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 10/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📜・rôles",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 12,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📰・recrutement-staff",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 8,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💬・discu-haut-gradés",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 7,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・bilan-live",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📊・quota-report",
+          "type": 0,
+          "parentId": "1395214653281534116",
+          "position": 4,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "✨・discord",
+          "type": 0,
+          "parentId": "1395214651842625543",
+          "position": 5,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📞・Vocal HRP 1",
+          "type": 2,
+          "parentId": "1395214652325101662",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💝・Nous soutenir",
+          "type": 4,
+          "parentId": null,
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🕗・Attente remboursement",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "Support",
+          "type": 4,
+          "parentId": null,
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "MAINTEAM",
+          "type": 4,
+          "parentId": null,
+          "position": 9,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 1/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 13,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "📢︲annonce-mt",
+          "type": 0,
+          "parentId": "1395214653818405051",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🟢・catégorie-legal",
+          "type": 0,
+          "parentId": "1395214652325101659",
+          "position": 1,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "⚡・Support 9/10",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 11,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "💖・annonce",
+          "type": 0,
+          "parentId": "1395214653641982028",
+          "position": 2,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🧩・wiki",
+          "type": 0,
+          "parentId": "1395214651603554451",
+          "position": 0,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        },
+        {
+          "name": "🎭・Staff en jeu 4/5",
+          "type": 2,
+          "parentId": "1395214652732080166",
+          "position": 16,
+          "topic": null,
+          "nsfw": false,
+          "rateLimitPerUser": 0
+        }
+      ],
+      "bans": []
+    },
+    "global": true
+  }
+]

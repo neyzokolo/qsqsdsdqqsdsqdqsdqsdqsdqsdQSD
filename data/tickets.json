@@ -1,0 +1,254 @@
+{
+  "1457105683542704395": {
+    "1492668782462894190": {
+      "ownerId": "1493687984862789642",
+      "type": "support",
+      "label": "Support",
+      "createdAt": 1775950370339,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1492677447853015182": {
+      "ownerId": "1493687984862789642",
+      "type": "support",
+      "label": "Support",
+      "createdAt": 1775952421253,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1492683740319580170": {
+      "ownerId": "1493687984862789642",
+      "type": "support",
+      "label": "Support",
+      "createdAt": 1775953921333,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1492685594730561606": {
+      "ownerId": "1493687984862789642",
+      "type": "support",
+      "label": "Support",
+      "createdAt": 1775954363443,
+      "claimedBy": null,
+      "closed": true
+    }
+  },
+  "1490396913395171481": {
+    "1495466116859035648": {
+      "ownerId": "1493687984862789642",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776617306828,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1495885856056283291": {
+      "ownerId": "345228674603417601",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776717380456,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1496270311350468660": {
+      "ownerId": "1495427239200821279",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776809041754,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1496275941478105088": {
+      "ownerId": "1449134106402230385",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776810384000,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1496491296368496763": {
+      "ownerId": "980455986013823006",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776861728698,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1496499774948642886": {
+      "ownerId": "1492839916185325581",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1776863750170,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1497999342395719781": {
+      "ownerId": "888689094950014986",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777221274794,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1498004640619434004": {
+      "ownerId": "1484589101125472357",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777222537998,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1498438836156629183": {
+      "ownerId": "372181096949088257",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777326058390,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1498773461647101982": {
+      "ownerId": "1486772021433208982",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777405839411,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1499729115421343836": {
+      "ownerId": "1413600174244368475",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777633684856,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1499869651688231173": {
+      "ownerId": "465949964506365952",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777667191303,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500045501981003776": {
+      "ownerId": "993102291215319070",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777709117284,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500253003196928040": {
+      "ownerId": "993102291215319070",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777758589493,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500256373227913411": {
+      "ownerId": "1466801632510607383",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777759392926,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500570116146987310": {
+      "ownerId": "854281699760537630",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777834195059,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500623123547164742": {
+      "ownerId": "1165657312220950648",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777846833067,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1500949853797089340": {
+      "ownerId": "1248927128129503266",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1777924731570,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1503480331527917701": {
+      "ownerId": "899230597262749736",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1778528044555,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1503480732251848775": {
+      "ownerId": "1360674142189523257",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1778528140240,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1505314571819417763": {
+      "ownerId": "1447694730820456609",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1778965361494,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1507109114260488292": {
+      "ownerId": "1410040244656410675",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1779393213683,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1508393405707976724": {
+      "ownerId": "1178689107254317086",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1779699412761,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1508573170251337728": {
+      "ownerId": "1495023747546222612",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1779742271869,
+      "claimedBy": null,
+      "closed": true
+    },
+    "1509302015304663162": {
+      "ownerId": "1503838854896156772",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1779916042208,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1509633848210624693": {
+      "ownerId": "1495023747546222612",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1779995157245,
+      "claimedBy": null,
+      "closed": false
+    },
+    "1510695042694779010": {
+      "ownerId": "1484589101125472357",
+      "type": "1495465241503600700",
+      "label": "Ticket",
+      "createdAt": 1780248165729,
+      "claimedBy": null,
+      "closed": false
+    }
+  }
+}

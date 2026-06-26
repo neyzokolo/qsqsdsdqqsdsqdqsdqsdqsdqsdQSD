@@ -1,0 +1,624 @@
+{
+  "1457105683542704395": {
+    "logs": {
+      "mod": "1493765333985787957",
+      "msg": "1493765335319580692",
+      "voice": "1493765337416466523",
+      "joinleave": "1493765343343022200",
+      "raid": "1493765332840484864",
+      "role": "1493765336288333844",
+      "boost": "1493765338712772698",
+      "ticket": "1493765339752697955"
+    },
+    "ticket": {
+      "panelChannelId": "1493326179669770351",
+      "categoryId": null,
+      "staffRoleId": null,
+      "transcriptChannelId": null,
+      "maxOpenPerUser": 2,
+      "options": [
+        {
+          "value": "support",
+          "label": "Support",
+          "emoji": "🐌",
+          "description": "Aide générale",
+          "categoryId": "1492659951691370567"
+        },
+        {
+          "value": "1492659951691370567",
+          "label": "teste",
+          "emoji": null,
+          "buttonText": "Ouvrir un ticket",
+          "description": "Aucune description",
+          "logsChannelId": null,
+          "mentionRoles": [],
+          "openMessage": "Merci d'avoir contacté le support\nDécrivez votre problème puis attendez de recevoir une réponse",
+          "accessRoles": [],
+          "categoryId": "1492659951691370567"
+        }
+      ],
+      "claimEnabled": false,
+      "autoclaim": false,
+      "autoDelete": false,
+      "closeOnLeave": false,
+      "claimLock": false,
+      "claimButton": false,
+      "closeButton": false,
+      "transcriptDM": true,
+      "forbiddenRoles": []
+    },
+    "autoroleId": null,
+    "antiraid": {
+      "enabled": false,
+      "joinLimit": 5,
+      "intervalSeconds": 10,
+      "action": "notify"
+    },
+    "prefix": "+",
+    "supportRoles": [
+      "1491904868208742503"
+    ],
+    "soutienNoLog": false,
+    "supportConfig": {
+      "keyword": ".gg/goldshop"
+    },
+    "wl": [],
+    "managers": [
+      "1332072417878737062"
+    ],
+    "derankIgnoredRoles": [
+      "1491904868208742503"
+    ],
+    "antilink": {
+      "enabled": true,
+      "max": 3,
+      "ignoredChannels": [],
+      "sanctionEnabled": false,
+      "type": "all"
+    },
+    "antirank": {
+      "enabled": false,
+      "type": "danger"
+    },
+    "antispam": {
+      "enabled": true,
+      "max": 2,
+      "interval": 5000,
+      "sanctionEnabled": false
+    },
+    "fivem": {
+      "ip": "151.240.100.10",
+      "port": "30135"
+    },
+    "publicChannels": [
+      "1467545247235182796"
+    ],
+    "autopublish": [],
+    "captcha": {
+      "enabled": true,
+      "channelId": "1492980032535134500",
+      "verifiedRoleId": "1491904868208742503"
+    },
+    "cmdPerms": {},
+    "counters": [
+      {
+        "channelId": "1492985870536675526",
+        "type": "humans"
+      },
+      {
+        "channelId": "1492986070411772065",
+        "type": "bots"
+      }
+    ],
+    "hideReply": true,
+    "modmail": {
+      "enabled": true,
+      "channelId": "1464812858511720606",
+      "staffRoleId": null,
+      "openThreads": {}
+    },
+    "permRoles": {
+      "1": "1491904868208742503"
+    },
+    "roleMenus": {},
+    "autoreacts": [],
+    "backups": [
+      {
+        "id": "M36UZ244",
+        "name": "dmall BlueLite",
+        "types": [
+          "role",
+          "emoji",
+          "salon",
+          "ban"
+        ],
+        "createdAt": 1776107014436,
+        "createdBy": "1493687984862789642",
+        "data": {
+          "roles": [
+            {
+              "name": "nouveau rôle",
+              "color": "#000000",
+              "hoist": true,
+              "mentionable": true,
+              "permissions": "1152848410707128",
+              "position": 6
+            },
+            {
+              "name": "Membre",
+              "color": "#000000",
+              "hoist": false,
+              "mentionable": false,
+              "permissions": "0",
+              "position": 4
+            }
+          ],
+          "emojis": [],
+          "channels": [
+            {
+              "name": "testeeee",
+              "type": 0,
+              "parentId": null,
+              "position": 2,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 30
+            },
+            {
+              "name": "Salons textuels",
+              "type": 4,
+              "parentId": null,
+              "position": 0,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "Salons vocaux",
+              "type": 4,
+              "parentId": null,
+              "position": 1,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "dmall",
+              "type": 0,
+              "parentId": null,
+              "position": 0,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "1",
+              "type": 0,
+              "parentId": null,
+              "position": 1,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "👤 Humains: 6",
+              "type": 2,
+              "parentId": null,
+              "position": 0,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "2",
+              "type": 0,
+              "parentId": "1493059522028241067",
+              "position": 0,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "🤖 Bots: 4",
+              "type": 2,
+              "parentId": null,
+              "position": 1,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "closed-3",
+              "type": 0,
+              "parentId": "1493059522028241067",
+              "position": 1,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "testeeee",
+              "type": 0,
+              "parentId": "1493059522028241067",
+              "position": 2,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 30
+            },
+            {
+              "name": "dev-supreme-bot",
+              "type": 0,
+              "parentId": "1493059522028241067",
+              "position": 3,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            },
+            {
+              "name": "verification",
+              "type": 0,
+              "parentId": "1493059522028241067",
+              "position": 4,
+              "topic": null,
+              "nsfw": false,
+              "rateLimitPerUser": 0
+            }
+          ],
+          "bans": [
+            {
+              "userId": "1163554013376168086",
+              "reason": null
+            }
+          ]
+        }
+      }
+    ],
+    "blacklist": [
+      "1126304049868853298"
+    ],
+    "antiautomod": {
+      "enabled": true,
+      "max": 3
+    },
+    "antiban": {
+      "enabled": true,
+      "max": 3,
+      "duration": 10
+    },
+    "embedColor": 10181046,
+    "lockjeton": {
+      "enabled": false,
+      "allowedRoles": [],
+      "allowedUsers": [],
+      "lockedChannels": [],
+      "message": "teste"
+    },
+    "joinRoles": [
+      "1491904868208742503"
+    ],
+    "ghostjoin": {
+      "enabled": true,
+      "channelIds": [
+        "1493326182261719050"
+      ],
+      "threshold": 30
+    },
+    "inviteBonus": {
+      "1493687984862789642": 1
+    },
+    "joinchannel": {
+      "channelId": "1493326179669770351"
+    },
+    "joinEmbed": {
+      "enabled": true,
+      "channelId": "1493326179669770351",
+      "title": null,
+      "description": "{user.mention} vient de nous rejoindre pour la {user.joinTimes}e fois, son compte a été créé {user.createdAt}. Il/Elle a été invité(e) par **{inviter.username}** (qui obtient **{invites.total}** invitations). Nous sommes désormais **{guild.memberCount}** !",
+      "color": 2841855,
+      "thumbnail": null,
+      "footer": null,
+      "image": null
+    },
+    "joindm": {
+      "enabled": true,
+      "message": "goldshop au top les frere ont a dit"
+    },
+    "leaveEmbed": {
+      "enabled": true,
+      "channelId": "1493326179669770351",
+      "title": "Au revoir !",
+      "description": "**{username}** vient de quitter **{server}**.\nNous sommes désormais **{membercount}** membres.",
+      "color": 16711680,
+      "thumbnail": true,
+      "footer": "© SupremeBots"
+    },
+    "leavechannel": {
+      "channelId": "1493326179669770351"
+    },
+    "leveling": {
+      "enabled": true,
+      "channelId": "1493326178545701118",
+      "multiplier": 1,
+      "ignoredChannels": [
+        "1493326172061434096"
+      ],
+      "ignoredRoles": []
+    },
+    "roleLevels": [
+      {
+        "roleId": "1491904868208742503",
+        "level": 1
+      }
+    ],
+    "roleLevelCumul": true
+  },
+  "1490396913395171481": {
+    "logs": {
+      "mod": "1492974918822793316",
+      "msg": "1492974919963775126",
+      "voice": "1492974922048475279",
+      "joinleave": "1492974925437468743",
+      "raid": "1492974917811966072",
+      "role": "1492974921037381792",
+      "boost": "1492974923306500319",
+      "ticket": "1492974924355080334"
+    },
+    "ticket": {
+      "panelChannelId": "1495465070895829092",
+      "categoryId": null,
+      "staffRoleId": null,
+      "transcriptChannelId": null,
+      "maxOpenPerUser": 1,
+      "options": [
+        {
+          "value": "1495465241503600700",
+          "label": "Ticket",
+          "emoji": "💙",
+          "buttonText": "Ticket",
+          "description": "Ticket SupremeBot",
+          "logsChannelId": "1492974924355080334",
+          "mentionRoles": [
+            "1492936852544688302"
+          ],
+          "openMessage": "Merci d'avoir contacté le support\nDécrivez votre problème puis attendez de recevoir une réponse",
+          "accessRoles": [
+            "1492936852544688302"
+          ],
+          "categoryId": "1495465241503600700"
+        }
+      ],
+      "claimEnabled": false,
+      "autoclaim": false,
+      "autoDelete": true,
+      "closeOnLeave": true,
+      "claimLock": false,
+      "claimButton": false,
+      "closeButton": false,
+      "transcriptDM": true,
+      "forbiddenRoles": []
+    },
+    "autoroleId": null,
+    "antiraid": {
+      "enabled": false,
+      "joinLimit": 5,
+      "intervalSeconds": 10,
+      "action": "notify"
+    },
+    "wl": [],
+    "managers": [],
+    "autopublish": [],
+    "captcha": {
+      "enabled": false,
+      "channelId": null,
+      "verifiedRoleId": null
+    },
+    "cmdPerms": {},
+    "permRoles": {},
+    "counters": [],
+    "hideReply": false,
+    "modmail": {
+      "enabled": false,
+      "channelId": null,
+      "staffRoleId": null,
+      "openThreads": {}
+    },
+    "joindm": {
+      "enabled": false,
+      "message": null
+    },
+    "joinchannel": {
+      "channelId": "1492936520896745502"
+    },
+    "joinEmbed": {
+      "enabled": true,
+      "channelId": "1492936520896745502",
+      "description": "{user.mention} vient de nous rejoindre pour la {user.joinTimes}e fois, son compte a été créé {user.createdAt}. Il/Elle a été invité(e) par **{inviter.username}** (qui obtient **{invites.total}** invitations). Nous sommes désormais **{guild.memberCount}** !",
+      "title": null,
+      "color": 2841855,
+      "footer": null,
+      "image": null,
+      "thumbnail": null
+    },
+    "roleMenus": {},
+    "autoreacts": [],
+    "backups": [],
+    "owners": [
+      "1493687984862789642"
+    ],
+    "joinRoles": [
+      "1492936854473801930"
+    ],
+    "blacklist": [
+      "1486401990052548618"
+    ],
+    "ghostjoin": {
+      "enabled": true,
+      "channelIds": [
+        "1492936454329078012",
+        "1492936150103359639"
+      ],
+      "threshold": 30
+    },
+    "joinmessage": {
+      "default": null,
+      "vanity": null,
+      "unknown": null
+    },
+    "leveling": {
+      "enabled": false
+    },
+    "paypalLink": "https://paypal.me/TibusOfficiel"
+  },
+  "_globalBuyers": [],
+  "1520083483211337908": {
+    "logs": {
+      "mod": "1520089448950267985",
+      "msg": "1520089458471342190",
+      "voice": "1520089463584194731",
+      "joinleave": "1520133336344035338",
+      "raid": "1520089445146169435",
+      "role": "1520133328270004237",
+      "boost": "1520133331226857592",
+      "ticket": "1520089469011628162"
+    },
+    "ticket": {
+      "panelChannelId": null,
+      "categoryId": null,
+      "staffRoleId": null,
+      "transcriptChannelId": null,
+      "maxOpenPerUser": 1,
+      "options": [
+        {
+          "value": "support",
+          "label": "Support",
+          "emoji": ":Role_Expert~2:",
+          "buttonText": "Ouvrir un ticket",
+          "description": "Aucune description",
+          "logsChannelId": null,
+          "mentionRoles": [],
+          "openMessage": "Merci d'avoir contacté le support\nDécrivez votre problème puis attendez de recevoir une réponse",
+          "accessRoles": [],
+          "categoryId": null
+        }
+      ],
+      "claimEnabled": false,
+      "autoclaim": false,
+      "autoDelete": false,
+      "closeOnLeave": false,
+      "claimLock": false,
+      "claimButton": false,
+      "closeButton": false,
+      "transcriptDM": false,
+      "forbiddenRoles": []
+    },
+    "autoroleId": null,
+    "antiraid": {
+      "enabled": false,
+      "joinLimit": 5,
+      "intervalSeconds": 10,
+      "action": "notify"
+    },
+    "wl": [
+      "1451656101270388847",
+      "1497313085667672224"
+    ],
+    "managers": [],
+    "prefix": "+",
+    "autopublish": [],
+    "captcha": {
+      "enabled": false,
+      "channelId": null,
+      "verifiedRoleId": null
+    },
+    "cmdPerms": {},
+    "permRoles": {},
+    "counters": [],
+    "hideReply": false,
+    "modmail": {
+      "enabled": false,
+      "channelId": null,
+      "staffRoleId": null,
+      "openThreads": {}
+    },
+    "joindm": {
+      "enabled": false,
+      "message": null
+    },
+    "joinchannel": {
+      "channelId": null
+    },
+    "joinEmbed": {
+      "enabled": false,
+      "channelId": null
+    },
+    "roleMenus": {},
+    "autoreacts": [],
+    "backups": [],
+    "owners": [
+      "1451656101270388847",
+      "1497313085667672224"
+    ],
+    "antiban": {
+      "enabled": false,
+      "max": 5,
+      "duration": 10
+    },
+    "antibot": {
+      "enabled": true,
+      "max": 1
+    },
+    "antichannel": {
+      "enabled": false,
+      "max": 2,
+      "duration": 10
+    },
+    "antieveryone": {
+      "enabled": false,
+      "max": 3,
+      "duration": 10,
+      "type": "renew"
+    },
+    "antirole": {
+      "enabled": true,
+      "max": 3,
+      "duration": 10
+    },
+    "antiunban": {
+      "enabled": false,
+      "max": 3,
+      "duration": 10
+    },
+    "supportRoles": [
+      "1520088334003736728"
+    ],
+    "supportConfig": {
+      "keyword": ".gg/gside"
+    },
+    "soutienNoLog": false,
+    "welcome": {
+      "enabled": true,
+      "mode": "embed",
+      "channelId": "1520088787399475282",
+      "joinCounts": {
+        "939181736875659264": 2
+      }
+    },
+    "antilink": {
+      "enabled": true,
+      "max": 3,
+      "ignoredChannels": [],
+      "sanctionEnabled": true,
+      "type": "all"
+    },
+    "fivem": {
+      "ip": "83.150.218.240",
+      "port": "30044"
+    },
+    "antispam": {
+      "enabled": false,
+      "max": 2,
+      "interval": 5000,
+      "sanctionEnabled": false
+    }
+  }
+}
