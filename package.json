@@ -1,0 +1,14 @@
+{
+  "name": "crow-bot-full",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Crow Bot avec tickets, logs, anti-raid et autoroles",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1"
+  }
+}
